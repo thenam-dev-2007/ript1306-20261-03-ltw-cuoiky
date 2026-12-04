@@ -1,0 +1,1 @@
+export const fm = (n) => (n ?? 0).toLocaleString("vi-VN") + "₫";
